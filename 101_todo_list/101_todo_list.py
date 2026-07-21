@@ -1,4 +1,3 @@
-print("I amde a mistake")
 import sys
 tasks = []
 
